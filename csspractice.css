@@ -1,0 +1,35 @@
+.header 
+{
+	background-color: #0000FF;
+	background-position: center;
+	color: white;
+}
+
+p {
+	font-size: 1.25em;
+	color: #0000ff;
+
+}
+
+.headings {
+	color:#ff0000;
+	font-style: italic;
+	font-family: Georgia, Times New Roman, Times, serif;
+
+}
+
+li {
+	font-size: 1.1em;
+	background-color: #00ff00;
+}
+
+.bottomborder {
+	border-bottom-style: solid;
+	border-bottom-width: thick;
+	border-bottom-color: #000000;
+
+}
+
+table {
+	width:750px;
+}
